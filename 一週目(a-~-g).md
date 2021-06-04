@@ -4,4 +4,4 @@
 
 # **使用例**
 ・cubeにaim constraintをアタッチして、動くSphereの間を見続けます。
-https://gyazo.com/aa71b80ef2cd79567f692318c4356bc8
+https://i.gyazo.com/aa71b80ef2cd79567f692318c4356bc8.gif
