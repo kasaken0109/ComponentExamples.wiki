@@ -23,5 +23,9 @@ weightの値を調整すると高い方に優先的に向きます。
 ・cubeにaim constraintをアタッチして、動くSphereの間を見続けます。
 ### inspectorの見方
 <a href="https://gyazo.com/d36e55cd59a95ed43ec01189aa9ee01b"><img src="https://i.gyazo.com/d36e55cd59a95ed43ec01189aa9ee01b.png" alt="Image from Gyazo" width="270.4"/></a>  
-source内のtransformに向かせたいオブジェクトをアサインします。  
-weightの値を調整すると高い方に優先的に向きます。
+Use Collider Mask : レイヤーの種類によって効果を適用するかどうか決めます  
+Collider Mask : 効果を受けるレイヤーの種類を決めます  
+Density : 水面の密度を決定します(水は１，海水は2位を目安に設定すると現実に近い挙動を取ります)  
+Surface Level : 効果を適用する水面の高さを設定します(水面の高さ以上には効果が適用されない)  
+Damping : Linearは数値が高いほど移動速度に制限を、Angularは数値が高いほど回転速度に制限をかけます  
+Flow : Angleは力を加えられる角度、Magnitudeは流れの大きさ、Variationは力の大きさにばらつきを生じさせます
