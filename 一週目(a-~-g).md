@@ -35,3 +35,36 @@ Flow : Angleは力を加えられる角度、Magnitudeは流れの大きさ、Va
   
 ## **出来そうなこと**
 ・2Dスクロールの水中ステージの実装！  
+
+***
+# 三日目　Cloth
+・Clothはアタッチしたオブジェクトに対し、布の挙動させるcomponentです。    
+・簡易的に布の実装が出来ます。
+
+## **使用例**
+<a href="https://gyazo.com/c7a627dfafb766410cb3deada0fa16a0"><img src="https://i.gyazo.com/c7a627dfafb766410cb3deada0fa16a0.gif" alt="Image from Gyazo" width="500"/></a>  
+・PlaneにClothコンポーネントをアタッチしてinspector上のUse Gravity にチェックを入れると落下する布の表現をしています。  
+### inspectorの見方
+<a href="https://gyazo.com/7247ee1aa35e8f0efa0eb30278b39231"><img src="https://i.gyazo.com/7247ee1aa35e8f0efa0eb30278b39231.png" alt="Image from Gyazo" width="260.8"/></a>  
+Use Gravity : 布に重力を適用するか設定します  
+Sphere Colliers : 布と衝突するオブジェクトのコライダーを設定します  
+**※注意！：Sphere CollidersかCapsule Collidersのサイズがどちらも0だとどこにも衝突しません！**   
+## **出来そうなこと**
+・キャラクターに付けるマントの簡易的な実装  
+・旗の作成
+
+***
+# 四日目　DropDown
+・DropDownはコンポーネントはアタッチしたUIオブジェクトに対し、ドロップダウン(クリックをすると選択肢が出てくる)の機能を付与するcomponentです。  
+・UIのDropDown作成時にデフォルトでついてくるコンポーネントなので基本的にはGameObject→UI→DropDownで作成すると使いやすいです。      
+<a href="https://gyazo.com/4e154e58a2d0c6663aebbcd831bd1430"><img src="https://i.gyazo.com/4e154e58a2d0c6663aebbcd831bd1430.png" alt="Image from Gyazo" width="240.8"/></a>  
+## **使用例**
+<a href="https://gyazo.com/7e18e339ac9d9b8ba78421c84a3dcfc2"><img src="https://i.gyazo.com/7e18e339ac9d9b8ba78421c84a3dcfc2.gif" alt="Image from Gyazo" width="500"/></a>  
+・ゲーム内で難易度調整に使用しています。(ここでは生成される敵(Cube)の数が増える)
+### inspectorの見方
+<a href="https://gyazo.com/bd945a2a85331d120b27896fe109ae2f"><img src="https://i.gyazo.com/bd945a2a85331d120b27896fe109ae2f.png" alt="Image from Gyazo" width="258.4"/></a>  
+今回は設定できる要素が多いので重要なものだけ説明します。  
+Options: 選択肢のテキスト、画像を変更出来ます。
+On Value Changed: 選択肢が選ばれた(ボタンを押された)時に呼ばれる関数を設定します。  
+## **出来そうなこと**
+・ゲームの難易度設定  
