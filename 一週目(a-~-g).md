@@ -64,7 +64,8 @@ Sphere Colliers : 布と衝突するオブジェクトのコライダーを設�
 ### inspectorの見方
 <a href="https://gyazo.com/bd945a2a85331d120b27896fe109ae2f"><img src="https://i.gyazo.com/bd945a2a85331d120b27896fe109ae2f.png" alt="Image from Gyazo" width="258.4"/></a>  
 今回は設定できる要素が多いので重要なものだけ説明します。  
-Options: 選択肢のテキスト、画像を変更出来ます。
+Options: 選択肢のテキスト、画像を変更出来ます。  
 On Value Changed: 選択肢が選ばれた(ボタンを押された)時に呼ばれる関数を設定します。  
+詳しいスクリプトでの実装は[こちら](https://github.com/kasaken0109/ComponentExamples/blob/master/Assets/Scripts/DropDownController.cs)を参考にしてください！
 ## **出来そうなこと**
 ・ゲームの難易度設定  
