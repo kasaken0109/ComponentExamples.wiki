@@ -73,9 +73,8 @@ On Value Changed: 選択肢が選ばれた(ボタンを押された)時に呼ば
 # 四日目　EventTrigger
 ・EventTriggerはコンポーネントはアタッチしたUIオブジェクトに対し、マウスで一定の動きをしたとき(マウスカーソルを当てる、クリックする)、  
  呼び出す関数(機能)を指定するためのcomponentです。  
-・同じような機能を持つButtonよりも呼び出す条件を指定できる、条件により別々の関数を呼び出せます。        
-<a href="https://gyazo.com/4e154e58a2d0c6663aebbcd831bd1430"><img src="https://i.gyazo.com/4e154e58a2d0c6663aebbcd831bd1430.png" alt="Image from Gyazo" width="240.8"/></a>  
+・同じような機能を持つButtonよりも呼び出す条件を指定できる、条件により別々の関数を呼び出せます。　　
 ## **使用例**
-<a href="https://gyazo.com/ff3e422f7c8206045f7c67506ad15dbe"><img src="https://i.gyazo.com/ff3e422f7c8206045f7c67506ad15dbe.gif" alt="Image from Gyazo" width="1105"/></a>    
+<a href="https://gyazo.com/4c2e82c448ed3b8c7f2e481ce6174041"><img src="https://i.gyazo.com/4c2e82c448ed3b8c7f2e481ce6174041.gif" alt="Image from Gyazo" width="1110"/></a>    
 ## **出来そうなこと**
 ・UI全般  
