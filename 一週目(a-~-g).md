@@ -1,5 +1,5 @@
-# 一日目　aim constrainer
-・aim constrainerはアタッチしたオブジェクトに対し、source内のtransformを向くようにするcomponentです。  
+# 一日目　Aim Constrainer
+・Aim Constrainerはアタッチしたオブジェクトに対し、source内のtransformを向くようにするcomponentです。  
 ・source内に複数transformがアサインされていた場合、transformのweightによって向く優先順位を設定します。  
 (全部１の場合はtransformの平均値をとります)
 
@@ -16,8 +16,8 @@ weightの値を調整すると高い方に優先的に向きます。
 
 ***
 
-# 二日目　buoyancy effector 2D
-・buoyancy effector 2Dはアタッチしたオブジェクトに対し、水中内の物理挙動をさせるcomponentです。    
+# 二日目　Buoyancy Effector 2D
+・Buoyancy Effector 2Dはアタッチしたオブジェクトに対し、水中内の物理挙動をさせるcomponentです。    
 ・Density(密度)よりMass(Objectの重さ)が大きいものは沈み、小さいものは浮く挙動をします。  
 **※注意！：このcomponentをアタッチしたオブジェクトには*Colliderのアタッチ*と*UsedByEffectorのチェック*が必須です！**  
 
@@ -69,3 +69,13 @@ On Value Changed: 選択肢が選ばれた(ボタンを押された)時に呼ば
 詳しいスクリプトでの実装は[こちら](https://github.com/kasaken0109/ComponentExamples/blob/master/Assets/Scripts/DropDownController.cs)を参考にしてください！
 ## **出来そうなこと**
 ・ゲームの難易度設定  
+***
+# 四日目　EventTrigger
+・EventTriggerはコンポーネントはアタッチしたUIオブジェクトに対し、マウスで一定の動きをしたとき(マウスカーソルを当てる、クリックする)、  
+ 呼び出す関数(機能)を指定するためのcomponentです。  
+・同じような機能を持つButtonよりも呼び出す条件を指定できる、条件により別々の関数を呼び出せます。        
+<a href="https://gyazo.com/4e154e58a2d0c6663aebbcd831bd1430"><img src="https://i.gyazo.com/4e154e58a2d0c6663aebbcd831bd1430.png" alt="Image from Gyazo" width="240.8"/></a>  
+## **使用例**
+<a href="https://gyazo.com/ff3e422f7c8206045f7c67506ad15dbe"><img src="https://i.gyazo.com/ff3e422f7c8206045f7c67506ad15dbe.gif" alt="Image from Gyazo" width="1105"/></a>    
+## **出来そうなこと**
+・UI全般  
