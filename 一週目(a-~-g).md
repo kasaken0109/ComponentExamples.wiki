@@ -78,3 +78,10 @@ On Value Changed: 選択肢が選ばれた(ボタンを押された)時に呼ば
 <a href="https://gyazo.com/4c2e82c448ed3b8c7f2e481ce6174041"><img src="https://i.gyazo.com/4c2e82c448ed3b8c7f2e481ce6174041.gif" alt="Image from Gyazo" width="1110"/></a>    
 ## **出来そうなこと**
 ・UI全般  
+
+# 五日目　FixedJoint
+・FixedJointはコンポーネントはアタッチしたオブジェクトに対し、RigidBodyの付いたオブジェクトを固定させることが出来るコンポーネントです。　　
+## **使用例**
+<a href="https://gyazo.com/895a85446950d4d8250f0e40e95ef258"><img src="https://i.gyazo.com/895a85446950d4d8250f0e40e95ef258.gif" alt="Image from Gyazo" width="1112.5"/></a>      
+## **出来そうなこと**
+・UFOキャッチヤー
