@@ -85,4 +85,4 @@ On Value Changed: 選択肢が選ばれた(ボタンを押された)時に呼ば
 <a href="https://gyazo.com/895a85446950d4d8250f0e40e95ef258"><img src="https://i.gyazo.com/895a85446950d4d8250f0e40e95ef258.gif" alt="Image from Gyazo" width="1112.5"/></a>      
 ## **出来そうなこと**
 ・UFOキャッチヤー  
-[ここ](http://127.0.0.1:8887/Builds/)でUFOキャッチャーを遊べます！  
+[ここ](http://127.0.0.1:8887/)でUFOキャッチャーを遊べます！  
