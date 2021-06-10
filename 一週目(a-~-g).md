@@ -70,7 +70,7 @@ On Value Changed: 選択肢が選ばれた(ボタンを押された)時に呼ば
 ## **出来そうなこと**
 ・ゲームの難易度設定  
 ***
-# 四日目　EventTrigger
+# 五日目　EventTrigger
 ・EventTriggerはコンポーネントはアタッチしたUIオブジェクトに対し、マウスで一定の動きをしたとき(マウスカーソルを当てる、クリックする)、  
  呼び出す関数(機能)を指定するためのcomponentです。  
 ・同じような機能を持つButtonよりも呼び出す条件を指定できる、条件により別々の関数を呼び出せます。　　
@@ -79,7 +79,7 @@ On Value Changed: 選択肢が選ばれた(ボタンを押された)時に呼ば
 ## **出来そうなこと**
 ・UI全般  
 
-# 五日目　FixedJoint
+# 六日目　FixedJoint
 ・FixedJointはコンポーネントはアタッチしたオブジェクトに対し、RigidBodyの付いたオブジェクトを固定させることが出来るコンポーネントです。　　
 ## **使用例**
 <a href="https://gyazo.com/895a85446950d4d8250f0e40e95ef258"><img src="https://i.gyazo.com/895a85446950d4d8250f0e40e95ef258.gif" alt="Image from Gyazo" width="1112.5"/></a>      
@@ -87,7 +87,7 @@ On Value Changed: 選択肢が選ばれた(ボタンを押された)時に呼ば
 ・UFOキャッチヤー  
 [ここ](http://127.0.0.1:8887/Builds/)でUFOキャッチャーを遊べます！  
 
-# 六日目　Grid Layout Group
+# 七日目　Grid Layout Group
 ・Grid Layout Groupはコンポーネントはアタッチしたオブジェクトに対し、子オブジェクトの整列位置を固定させることが出来るコンポーネントです。　　
 ## **使用例**
 <a href="https://gyazo.com/f858bdd046607ae140b8881e84cd4963"><img src="https://i.gyazo.com/f858bdd046607ae140b8881e84cd4963.png" alt="Image from Gyazo" width="704.8"/></a>  
