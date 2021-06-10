@@ -86,3 +86,13 @@ On Value Changed: 選択肢が選ばれた(ボタンを押された)時に呼ば
 ## **出来そうなこと**
 ・UFOキャッチヤー  
 [ここ](http://127.0.0.1:8887/Builds/)でUFOキャッチャーを遊べます！  
+
+# 六日目　Grid Layout Group
+・Grid Layout Groupはコンポーネントはアタッチしたオブジェクトに対し、子オブジェクトの整列位置を固定させることが出来るコンポーネントです。　　
+## **使用例**
+<a href="https://gyazo.com/f858bdd046607ae140b8881e84cd4963"><img src="https://i.gyazo.com/f858bdd046607ae140b8881e84cd4963.png" alt="Image from Gyazo" width="704.8"/></a>  
+CanvasにGrid Layout GroupをアタッチしてボタンUIをCanvasの子オブジェクトにするとボタンUIを位置調整せずに整列できます！  
+<a href="https://gyazo.com/82466f9af2a270cd1b1e736e3aa67c27"><img src="https://i.gyazo.com/82466f9af2a270cd1b1e736e3aa67c27.png" alt="Image from Gyazo" width="257.6"/></a>  
+・Cell Sizeは子オブジェクトの大きさを、Spacingは間隔を、ChildAlignmentは子オブジェクトの全体の位置を調整します！
+## **出来そうなこと**
+・カードゲーム   
