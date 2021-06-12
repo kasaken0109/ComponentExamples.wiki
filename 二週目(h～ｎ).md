@@ -18,8 +18,8 @@
 プレイヤーの名前を入力させてその名前を画面上部に表示します。  
 <a href="https://gyazo.com/0d650df794258b654f9eb49229774edf"><img src="https://i.gyazo.com/0d650df794258b654f9eb49229774edf.gif" alt="Image from Gyazo" width="500"/></a>    
 ・On Value Changedでは入力されたテキストの値が変わったときに呼ばれる関数を指定できます。  
-・On End　Editでは入力後エンターキーを押したときに呼ばれる関数を指定出来ます。
+・On End　Editでは入力後エンターキーを押したときに呼ばれる関数を指定出来ます。  
 <a href="https://gyazo.com/bb5fb45ba85d916e3e34ffecbf531d94"><img src="https://i.gyazo.com/bb5fb45ba85d916e3e34ffecbf531d94.png" alt="Image from Gyazo" width="265.6"/></a>  
-・スクリプトはこちらから
+・スクリプトは[こちら](https://github.com/kasaken0109/ComponentExamples/blob/main/Assets/InputManager.cs)から
 ## **出来そうなこと**
 ・キャラクリエイトの一部の実装！
