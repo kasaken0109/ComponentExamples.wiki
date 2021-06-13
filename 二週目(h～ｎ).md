@@ -62,4 +62,5 @@
 <a href="https://gyazo.com/c1190c632c2e19722ff34853d2574a22"><img src="https://i.gyazo.com/c1190c632c2e19722ff34853d2574a22.gif" alt="Image from Gyazo" width="1092.5"/></a>      
 
 ## **出来そうなこと**
-・キャラクリエイトの一部の実装！
+・パズルゲームの一部の機能の実装
+！
