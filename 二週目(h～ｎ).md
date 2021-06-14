@@ -34,5 +34,17 @@
 <a href="https://gyazo.com/c1190c632c2e19722ff34853d2574a22"><img src="https://i.gyazo.com/c1190c632c2e19722ff34853d2574a22.gif" alt="Image from Gyazo" width="1092.5"/></a>      
 
 ## **出来そうなこと**
-・パズルゲームの一部の機能の実装
-！
+・パズルゲームの一部の機能の実装！  
+
+# 四日目　Mask
+・Mask はアタッチしたImageオブジェクトに対し、Imageの形状で形を隠すことが出来る機能を追加するcomponentです。  
+
+## **使用例**
+アニメーションでたまにある演出を作成出来ます。  
+<a href="https://gyazo.com/42b602a98e78c13b2a33a130234b76c5"><img src="https://i.gyazo.com/42b602a98e78c13b2a33a130234b76c5.gif" alt="Image from Gyazo" width="500"/></a>    
+
+<a href="https://gyazo.com/f92226c1e1ff0eb4d8b70e628f0bd511"><img src="https://i.gyazo.com/f92226c1e1ff0eb4d8b70e628f0bd511.png" alt="Image from Gyazo" width="188"/></a>  
+・上の図のように切り取りたいImage Componentアタッチ済みのオブジェクトをMask追加済みのImage Componentアタッチ済みのオブジェクトの  
+ 子オブジェクトにする必要があります
+## **出来そうなこと**
+・カードゲームのカードイラストの枠修正！
