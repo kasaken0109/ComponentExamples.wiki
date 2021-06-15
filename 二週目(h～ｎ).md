@@ -25,7 +25,7 @@
 ## **出来そうなこと**
 ・キャラクリエイトの一部の実装！
 
-
+***
 # 三日目　Line Renderer
 ・Line Rendererはアタッチしたオブジェクトに対し、線を描画出来る機能を追加するcomponentです。  
 
@@ -35,6 +35,8 @@
 
 ## **出来そうなこと**
 ・パズルゲームの一部の機能の実装！  
+
+***
 
 # 四日目　Mask
 ・Mask はアタッチしたImageオブジェクトに対し、Imageの形状で形を隠すことが出来る機能を追加するcomponentです。  
@@ -48,3 +50,18 @@
  子オブジェクトにする必要があります
 ## **出来そうなこと**
 ・カードゲームのカードイラストの枠修正！
+
+***
+
+# 五日目　Nav Mesh Agent
+・Nav Mesh Agent はアタッチしたオブジェクトに対し、障害物の間の経路を縫って移動させる機能を追加するcomponentです。  
+
+## **使用例**
+敵にプレイヤーを追いかけさせます。  
+<a href="https://gyazo.com/dbfe2d90b88d0f01596eba45491d2df2"><img src="https://i.gyazo.com/dbfe2d90b88d0f01596eba45491d2df2.gif" alt="Image from Gyazo" width="500"/></a>    
+ 
+１．障害物にしたいオブジェクト、床となるオブジェクトをinspectorからNavigation Staticに設定します  
+2.Window→AI→NavigationでBakeタブでBakeします  
+3.スクリプト内でSetDestinationメソッドを使い。目標地点をプレイヤーにして完了です
+## **出来そうなこと**
+・敵の徘徊処理！
