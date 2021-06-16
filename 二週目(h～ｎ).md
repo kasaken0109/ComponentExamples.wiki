@@ -65,3 +65,17 @@
 3.スクリプト内でSetDestinationメソッドを使い。目標地点をプレイヤーにして完了です
 ## **出来そうなこと**
 ・敵の徘徊処理！
+
+***
+
+# 六日目　Outline
+・Outline はTextやImageオブジェクトに対し、輪郭機能を追加するcomponentです。  
+
+## **使用例**
+文字を目立たせます  
+<a href="https://gyazo.com/21692b97b44f1a875dd1731e5bc8e031"><img src="https://i.gyazo.com/21692b97b44f1a875dd1731e5bc8e031.png" alt="Image from Gyazo" width="500"/></a>    
+ 
+<a href="https://gyazo.com/b195b773ac3fd1a302705540b3ad1461"><img src="https://i.gyazo.com/b195b773ac3fd1a302705540b3ad1461.png" alt="Image from Gyazo" width="268.8"/></a>  
+・inspector上で輪郭を投影する位置(Effect Distance)、色などを指定できます
+## **出来そうなこと**
+・Imageテキストの加工！
