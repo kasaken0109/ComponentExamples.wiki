@@ -79,3 +79,19 @@
 ・inspector上で輪郭を投影する位置(Effect Distance)、色などを指定できます
 ## **出来そうなこと**
 ・Imageテキストの加工！
+
+***
+
+# 七日目　Point Effector 2D
+・Point Effector 2D は力を加えるcomponentです。
+・Colliderの範囲に効果が適用されます！
+**注意：効果を発生させるオブジェクトにはColliderが必要でIsTrigger、UsedByEffectorにチェックが必要です！**  
+
+## **使用例**
+重力地点を発生させます  
+<a href="https://gyazo.com/9efdb8b82ba9102f3bd24d4c4d413e37"><img src="https://i.gyazo.com/9efdb8b82ba9102f3bd24d4c4d413e37.gif" alt="Image from Gyazo" width="500"/></a>    
+ 
+<a href="https://gyazo.com/9c770761dc5b410ed1dd83e9ea580382"><img src="https://i.gyazo.com/9c770761dc5b410ed1dd83e9ea580382.png" alt="Image from Gyazo" width="264"/></a>  
+・Force Magnitudeは正だと反発力、負だと引力を発生させます
+## **出来そうなこと**
+・一定範囲内に近寄るとコインが集まる機能の実装！
