@@ -25,8 +25,8 @@ Minvalueを0.5にすることでScaleが1より小さくならないようにし
 # 三日目　Trial Renderer
 ・Trial Rendererはオブジェクトに対し、軌跡を表示する機能を追加するcomponentです。  
 ## **使用例**
-Playerの移動した後を一定時間表示する
-<a href="https://gyazo.com/0c776b51346fc613b4b5fcc191576104"><img src="https://i.gyazo.com/0c776b51346fc613b4b5fcc191576104.gif" alt="Image from Gyazo" width="500"/></a>    
+<a href="https://gyazo.com/0c776b51346fc613b4b5fcc191576104"><img src="https://i.gyazo.com/0c776b51346fc613b4b5fcc191576104.gif" alt="Image from Gyazo" width="500"/></a>  
+Playerの移動した後を一定時間表示する    
 <a href="https://gyazo.com/8e35a9d5211a5e9dff39060d27f0f2a0"><img src="https://i.gyazo.com/8e35a9d5211a5e9dff39060d27f0f2a0.png" alt="Image from Gyazo" width="304"/></a>  
 ・Timeで軌跡が残る時間を調整し、太さをinspecter上部のグラフを調整して、徐々に細くなっていく軌跡を作成できます。  
 ・Materialはエフェクトによく使うDefault Particleを使用しました。  
