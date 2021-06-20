@@ -19,4 +19,15 @@ Sliderの値によってCubeの大きさを変える。
 [EventTrigger](https://github.com/kasaken0109/ComponentExamples/wiki/%E4%B8%80%E9%80%B1%E7%9B%AE(a-~-g)#%E4%BA%94%E6%97%A5%E7%9B%AEeventtrigger)と同様に  値が変わったときに呼び出す関数をinspectorから設定しています。  
 Minvalueを0.5にすることでScaleが1より小さくならないようにしました。  
 ## **出来そうなこと**
-・鏡の実装！      
+・鏡の実装！
+
+***
+# 三日目　Trial Renderer
+・Trial Rendererはオブジェクトに対し、軌跡を表示する機能を追加するcomponentです。  
+## **使用例**
+Playerの移動した後を一定時間表示する。  
+<a href="https://gyazo.com/8e35a9d5211a5e9dff39060d27f0f2a0"><img src="https://i.gyazo.com/8e35a9d5211a5e9dff39060d27f0f2a0.png" alt="Image from Gyazo" width="304"/></a>  
+・Timeで軌跡が残る時間を調整し、太さをinspecter上部のグラフを調整して、徐々に細くなっていく軌跡を作成できます。  
+・Materialはエフェクトによく使うDefault Particleを使用しました。  
+## **出来そうなこと**
+・痕跡の実装！      
