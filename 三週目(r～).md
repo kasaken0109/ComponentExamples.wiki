@@ -31,4 +31,19 @@ Playerの移動した後を一定時間表示する
 ・Timeで軌跡が残る時間を調整し、太さをinspecter上部のグラフを調整して、徐々に細くなっていく軌跡を作成できます。  
 ・Materialはエフェクトによく使うDefault Particleを使用しました。  
 ## **出来そうなこと**
-・痕跡の実装！      
+・痕跡の実装！ 
+
+***
+# 四日目　Video Player
+・Video Playerはオブジェクトに対し、Videoを再生する機能を追加するcomponentです。  
+## **使用例**
+<a href="https://gyazo.com/69b0c24e4e969c28c0604962f74eafd3"><img src="https://i.gyazo.com/69b0c24e4e969c28c0604962f74eafd3.gif" alt="Image from Gyazo" width="500"/></a>  
+動画を障害物壁面に表示する    
+<a href="https://gyazo.com/85705c370702c259c3477b9244fc783b"><img src="https://i.gyazo.com/85705c370702c259c3477b9244fc783b.png" alt="Image from Gyazo" width="287.2"/></a>  
+・Loopにチェックを入れ、繰り返し再生出来るようにします。    
+## **動画の設定の注意**  
+<a href="https://gyazo.com/e31b7c87f62b9a990a748d1ee86faaae"><img src="https://i.gyazo.com/e31b7c87f62b9a990a748d1ee86faaae.png" alt="Image from Gyazo" width="296"/></a>  
+・シーン内で動画の反転などが起こってしまった場合、動画のImport settingsを変更する必要があります。  
+・動画の縦反転はFlip Vertically、横反転はFlip Horizontally にチェックを入れ、その後Transcodeにチェックを入れ、変更をapplyします。
+## **出来そうなこと**
+・動画チュートリアルのシーン内表示！     
