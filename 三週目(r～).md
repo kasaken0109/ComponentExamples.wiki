@@ -46,4 +46,18 @@ Playerの移動した後を一定時間表示する
 ・シーン内で動画の反転などが起こってしまった場合、動画のImport settingsを変更する必要があります。  
 ・動画の縦反転はFlip Vertically、横反転はFlip Horizontally にチェックを入れ、その後Transcodeにチェックを入れ、変更をapplyします。
 ## **出来そうなこと**
-・動画チュートリアルのシーン内表示！     
+・動画チュートリアルのシーン内表示！    
+***
+# 五日目　Wind Zone
+・Wind Zoneはアタッチしたオブジェクトに対し、treeアセットに対し風のような挙動を追加するcomponentです。  
+## **使用例**
+<a href="https://gyazo.com/3d0d6bbe7edf24b4b6e6f51a20a55dfe"><img src="https://i.gyazo.com/3d0d6bbe7edf24b4b6e6f51a20a55dfe.gif" alt="Image from Gyazo" width="500"/></a>  
+そよ風と強風の例をどちらも選べるシーンを作成した    
+<a href="https://gyazo.com/39c91e540034bee80cd49d3d3cbc72b8"><img src="https://i.gyazo.com/39c91e540034bee80cd49d3d3cbc72b8.png" alt="Image from Gyazo" width="299.2"/></a>
+<a href="https://gyazo.com/1038f3d7df7740b538b12eafefe398ea"><img src="https://i.gyazo.com/1038f3d7df7740b538b12eafefe398ea.png" alt="Image from Gyazo" width="296.8"/></a>    
+・そよ風は上図左、強風は右図の値をinspectorに設定しました    
+## **注意**    
+・使用する木は[Treeエディター](https://docs.unity3d.com/ja/2018.4/Manual/class-Tree.html) で作られた木である必要があります。   
+・今回使用したアセットは[こちら](https://assetstore.unity.com/packages/3d/vegetation/trees/realistic-tree-10-54724)。
+## **出来そうなこと**
+・ヘリコプターなどが発生させる突風の表現！    
